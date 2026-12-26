@@ -304,8 +304,8 @@ project.ipynb               код и описание этапов
 README.md                   описание проекта
 AI_LOG.md                   журнал использования ИИ
 requirements.txt            зависимости
-data/processed/dataset.csv  итоговый датасет
-figures/                    графики
+dataset.csv                 итоговый датасет
+.gitignore                  игнорирование токена и кэша
 ```
 
 Запуск:
