@@ -275,7 +275,7 @@
 | 1 | Wack Niggaz (Bonus Beats) | Unreleased Joints Volume 5 (2004) | не указаны | Kanye West | https://genius.com/Kanye-west-wack-niggas-demo-lyrics | no |
 | 2 | Everything We Need | Jesus Is King (2019) | producer: Finatik N Zac, Ronny J, Ye | Kanye West, Federico Vindver, BoogzDaBeast, RONNY J, MIKE DEAN & Jess Jackson | https://genius.com/Kanye-west-everything-we-need-lyrics | partial |
 | 3 | Never Abandon Your Family | Life of the Party (2022) | не указаны | Kanye West & Ojivolta | https://genius.com/Kanye-west-never-abandon-your-family-lyrics | no |
-| 4 | Jesus Is Lord | Jesus Is King (2019) | producer: Angel Lopez, Brian “All Day” Miller, Federico Vindver, Timbaland, Ye | Kanye West, Timbaland, Brian Miller, Federico Vindver & BabeTruth | https://genius.com/Kanye-west-jesus-is-lord-lyrics | partial |
+| 4 | Jesus Is Lord | Jesus Is King (2019) | producer: Angel Lopez, Brian “All Day” Miller, Federico Vindver, Timbaland, Ye | Kanye West, Timbaland, Brian Miller, Federico Vindver & BabeTruth | https://genius.com/Kanye-west-jesus-is-lord-lyrics | yes (Angel Lopez и BabeTruth - один человек) |
 | 5 | New Again | Donda (2021) | 88‐Keys;Boogz;Dem Jointz;Mia Wallis;Ojivolta;Wallis Lane | Kanye West, Dem Jointz, 88-Keys, Ojivolta, BoogzDaBeast, Wallis Lane & Mia Wallis | https://genius.com/Kanye-west-new-again-lyrics | yes |
 | 6 | GEMINI SEASON | GEMINI SEASON (2026) | не указаны | Kanye West | https://genius.com/Kanye-west-gemini-season-lyrics | no |
 | 7 | Ghost Town | ye (2018) | producer: Ye; co-producer: Mike Dean; additional: Francis and the Lights, benny blanco | Kanye West, MIKE DEAN, benny blanco, Francis and the Lights & Noah Goldstein | https://genius.com/Kanye-west-ghost-town-lyrics | partial |
